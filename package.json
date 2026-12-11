@@ -11,6 +11,7 @@
     "postcss": "^8.5.18",
     "uuid": "^11.1.1",
     "brace-expansion": "5.0.12",
+    "cross-spawn": "^7.1.0",
     "fast-uri": "^3.1.9",
     "cosmiconfig/js-yaml": "4.3.2",
     "load-nyc-config/js-yaml": "3.15.2",
